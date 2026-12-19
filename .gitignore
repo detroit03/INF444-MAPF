@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Editörler ve işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+
+# Deney çıktıları: rapora giren tam deneyin sonuçları ve şekilleri eklenir, gerisi yeniden üretilebilir
+results/raw/*
+!results/raw/full.csv
+!results/raw/full.json
+!results/raw/variants.csv
+!results/raw/variants.json
+results/figures/pilot/

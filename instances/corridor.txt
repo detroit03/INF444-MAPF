@@ -1,0 +1,11 @@
+# Two agents must swap sides in a corridor with a single side pocket.
+# Planned independently they collide; a MAPF solver has to use the pocket.
+height 3
+width 7
+map
+@@@.@@@
+.......
+@@@@@@@
+agents 2
+1 0 1 6
+1 6 1 0

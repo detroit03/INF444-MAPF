@@ -1,0 +1,12 @@
+# Demo 2: the corridor of corridor.txt. Prioritized planning fails: agent 0
+# is planned first and blocks the corridor. joint_astar and cbs solve it with
+# SOC 15: agent 1 steps into the side pocket while agent 0 passes.
+height 3
+width 7
+map
+@@@.@@@
+.......
+@@@@@@@
+agents 2
+1 0 1 6
+1 6 1 0

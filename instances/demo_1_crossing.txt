@@ -1,0 +1,18 @@
+# Demo 1: four agents cross an intersection to the opposite arm.
+# Planned independently, all of them reach the centre at t=3 and collide;
+# the open 3x3 centre leaves room to go around each other.
+height 7
+width 7
+map
+@@@.@@@
+@@@.@@@
+@@...@@
+.......
+@@...@@
+@@@.@@@
+@@@.@@@
+agents 4
+3 0 3 6
+3 6 3 0
+0 3 6 3
+6 3 0 3
